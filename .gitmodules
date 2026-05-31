@@ -1,0 +1,6 @@
+[submodule "qc-frontend"]
+	path = qc-frontend
+	url = https://github.com/thuhnng/qc-frontend.git
+[submodule "qc-backend"]
+	path = qc-backend
+	url = https://github.com/thuhnng/qc-backend.git
